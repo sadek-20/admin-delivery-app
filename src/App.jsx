@@ -1,0 +1,25 @@
+import { Route, Routes } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import SideBar from "./components/SideBar";
+import Add from "./pages/Add";
+import List from "./pages/List";
+import Orders from "./pages/Orders";
+
+const App = () => {
+  return (
+    <div>
+      <Navbar />
+      <hr />
+      <div className="flex">
+        <SideBar />
+        <Routes>
+          <Route path="/add" element={<Add />} />
+          <Route path="/list" element={<List />} />
+          <Route path="/orders" element={<Orders />} />
+        </Routes>
+      </div>
+    </div>
+  );
+};
+
+export default App;
